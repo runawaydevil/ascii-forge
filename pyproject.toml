@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asciiforge"
+version = "0.0.1"
+description = "Render images as coloured text art: HTML, SVG, ANSI or plain text."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Pablo Murad", email = "pablomurad@pm.me" }]
+maintainers = [{ name = "Pablo Murad", email = "pablomurad@pm.me" }]
+keywords = ["ascii", "ascii-art", "image", "text-art", "cgi", "wsgi", "svg"]
+dependencies = ["Pillow>=10.0"]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+    "Topic :: Artistic Software",
+]
+
+[project.scripts]
+asciiforge = "asciiforge.cli:main"
+
+[tool.setuptools]
+packages = ["asciiforge"]
+
+[tool.setuptools.package-data]
+asciiforge = ["py.typed"]
